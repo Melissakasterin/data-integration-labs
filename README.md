@@ -8,8 +8,11 @@ Melissa Kasterin ([Melissakasterin](https://github.com/Melissakasterin)) · [Cou
 
 | Lab | Description |
 |---|---|
-| [Lab 01](labs/01/) | Open Source Software and Open Data |
-| [Lab 02](labs/02/) | Command Line Interface |
+| [Lab 01](labs/01/) | Open Source Software and Open Data: dataset profile and FAIR check of GDELT |
+| [Lab 02](labs/02/) | Command Line Interface: Bash script to download GDELT and Wikipedia pageview data |
+| [Lab 03](labs/03/) | Version Control: commit graphs, branches, merge conflicts and pull requests in a team |
+| [Lab 04](labs/04/) | Agentic Coding: AI coding agent setup, pair project [co2-pipeline](https://github.com/Melissakasterin/co2-pipeline) and an AGENTS.md for our team repository |
+| [Lab 05](labs/05/) | Web Scraping: NHL statistics from an HTML table and Oscar films from a JSON API, built with AI support (see [AI_USAGE.md](AI_USAGE.md)) |
 
 ### Lab 01 Files
 
