@@ -142,3 +142,8 @@ Für Lab 1 habe ich ChatGPT und Claude verwendet. Die KI-Tools haben mich vor al
 - **Was die KI gemacht hat:** Claude hat die Anforderungen geprüft und einen Entwurf für `SOURCE_CHECK.md` erstellt, auf Grundlage von Idmans Source Check und dem Scraper im Gruppen-Repo. robots.txt habe ich selbst geprüft und die Werte eingetragen.
 - **Übernommen, geändert, verworfen:** Den Entwurf habe ich übernommen. Die Angaben zu robots.txt (gesperrte Pfade, kein Crawl-delay, Prüfdatum) habe ich selbst in Safari geprüft und eingetragen. Der Satz zur Lizenz unseres Datensatzes folgt nach der Gruppenentscheidung.
 - **Wie geprüft:** robots.txt am 12.12.2026 selbst gelesen, die 8 Punkte mit der Aufgabenstellung abgeglichen, Technik und Aufwand mit `src/scrape_tours.py` im Gruppen-Repo verglichen (9 Seiten, 2 Sekunden Pause, requests + Beautiful Soup).
+
+## 12.12.2026 · Lab 7, Task 8 · labs/07/README.md
+- **Was die KI gemacht hat:** Claude hat den Bericht für `labs/07/README.md` aus meiner Bereinigung von GDELT (PR #17) und meinem Review von PR #16 formuliert.
+- **Übernommen, geändert, verworfen:** Übernommen. Die Bereinigung und das Review habe ich selbst durchgeführt (siehe AI_USAGE.md im Gruppen-Repo).
+- **Wie geprüft:** Die Angaben mit der Ausgabe von `python src/clean_gdelt.py` und den beiden PRs auf GitHub abgeglichen.
