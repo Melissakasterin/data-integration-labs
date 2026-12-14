@@ -171,3 +171,9 @@ Für Lab 1 habe ich ChatGPT und Claude verwendet. Die KI-Tools haben mich vor al
 - **Was die KI gemacht hat:** Claude hat `src/clean.py` (Bereinigung, Log, `check_nhl()`, `check_oscars()`, Join mit `franchises.csv`), `franchises.csv`, `explore.ipynb` mit den Antworten und `README.md` geschrieben und vorher mit meinen Dateien aus Lab 5 getestet. Die Zuordnungen der Franchises und die Gründe für kurze und fehlende Saisons hat Claude auf Wikipedia nachgeschlagen.
 - **Übernommen, geändert, verworfen:** Übernommen. Abrufzeiten und den Inhalt der Oscar-JSONs habe ich aus meinem Cache von Lab 5 geliefert.
 - **Wie geprüft:** `data/raw/` ist schreibgeschützt (`echo "fix" >> data/raw/nhl.csv` → `permission denied`). Nach `rm -rf data/processed` baut `python src/clean.py` alles neu, alle Prüfungen bestehen. `explore.ipynb` läuft mit `jupyter nbconvert --execute` ohne Fehler durch.
+
+## 14.12.2026 · Lab 7, Teil B, Task 6 (labs/07/schools.md)
+- **Tool und Modell:** Claude (Anthropic) im Chat, eingestelltes Modell `claude-opus-5-5`.
+- **Was die KI gemacht hat:** Claude hat die Aufgabenstellung im Kurs-Repo gefunden, ein Skript mit allen Befehlen für die 7 Fragen geschrieben (vorher mit Testdaten im Format der Schuldatei geprüft) und nach meinem Lauf `schools.md` mit meinen Ausgaben und den Antworten formuliert.
+- **Übernommen, geändert, verworfen:** Übernommen. Bei Code `81` (Schulischer Lernort) ist die Einordnung als „keine Schule“ eine eigene Entscheidung, begründet in der Antwort.
+- **Wie geprüft:** Die Daten habe ich am 14.12.2026 selbst heruntergeladen und alle Befehle auf meinem MacBook ausgeführt. Die Zahlen in den Antworten habe ich mit den Ausgaben verglichen (z. B. 1.334 + 2.470 + 1 = 3.805). Mit `git status` geprüft, dass kein `data`-Ordner committet wird.
