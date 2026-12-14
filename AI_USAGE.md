@@ -159,3 +159,9 @@ Für Lab 1 habe ich ChatGPT und Claude verwendet. Die KI-Tools haben mich vor al
 - **Was die KI gemacht hat:** Claude hat die Klassen `Inventory`, `Player`, `Encounter`, `Treasure`, `Potion` und `Monster`, die Spielläufe von Ada und Bob und die Antworten in den Markdown-Zellen geschrieben.
 - **Übernommen, geändert, verworfen:** Übernommen.
 - **Wie geprüft:** Die drei Spielskripte (`cellar/treasure`, `cellar/armoury/potion`, `cellar/armoury/chamber/statue`) habe ich selbst mit `grep -v '^$'` gelesen. Das Notebook läuft mit frischem Kernel durch, beide `assert`s aus der Aufgabe (Ada: 10 HP, `["amulet", "coins", "sword"]`) und die zusätzlichen bestehen.
+
+## 14.12.2026 · Lab 6, Task 4 und 5 (citibike.ipynb)
+- **Tool und Modell:** Claude (Anthropic) im Chat, eingestelltes Modell `claude-opus-5-5`.
+- **Was die KI gemacht hat:** Claude hat den Code für Task 4 und 5 geschrieben (vorher mit Testdaten im Format der Citi-Bike-Dateien geprüft) und nach meinem Lauf die Antworten in den Markdown-Zellen mit meinen Ergebnissen formuliert.
+- **Übernommen, geändert, verworfen:** Übernommen.
+- **Wie geprüft:** Die Daten für Oktober und November habe ich selbst heruntergeladen und das Notebook auf meinem MacBook mit `jupyter nbconvert --execute` ausgeführt. Alle `assert`s bestehen (`Alle Vergleiche mit Task 4 bestanden.`). Die Zahlen in den Antworten habe ich mit den Ausgaben verglichen. Mit `git status` geprüft, dass kein `data`-Ordner committet wird.
