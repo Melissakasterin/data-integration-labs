@@ -183,3 +183,9 @@ Für Lab 1 habe ich ChatGPT und Claude verwendet. Die KI-Tools haben mich vor al
 - **Was die KI gemacht hat:** Claude hat das Notebook geschrieben (Einlesen, Regeltabelle mit `str.fullmatch()`, Gruppierung der abgelehnten URLs, Regel mit `urlparse()`, Muster mit `re.VERBOSE`, Joins mit `validate=` und `indicator=True`, drei Varianten von `pd.to_datetime`), es vorher mit Testdaten im Format der Schuldatei geprüft und nach meinem Lauf die Antworten mit meinen Ergebnissen formuliert. Das URL-Muster stammt von der Folie „URLs“.
 - **Übernommen, geändert, verworfen:** Übernommen. Welche Zeilen keine Schulen sind, folgt meiner Entscheidung aus Task 6.
 - **Wie geprüft:** Das Notebook läuft auf meinem MacBook mit `jupyter nbconvert --execute` von oben bis unten durch, die `assert`s bestehen (24 Spalten, 5.651 Zeilen = `wc -l` − 2). Die Zahlen in den Antworten habe ich mit den Ausgaben verglichen, z. B. 5.651 − 200 − 27 = 5.424.
+
+## 14.12.2026 · Lab 8, Task 8 (labs/08/README.md)
+- **Tool und Modell:** Claude (Anthropic) im Chat, eingestelltes Modell `claude-opus-5-5`.
+- **Was die KI gemacht hat:** Claude hat die README mit den Links zu meinen und den von mir reviewten Pull Requests geschrieben und die beiden Pitches aus unserer World-Café-Vorbereitung formuliert.
+- **Übernommen, geändert, verworfen:** Übernommen. Die Zahlen stammen aus unserem Team-Repository (Stand 14.12.2026).
+- **Wie geprüft:** Die Links und die Zahlen habe ich mit den Pull Requests und dem Datensatz verglichen.
