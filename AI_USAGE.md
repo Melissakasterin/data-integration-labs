@@ -189,3 +189,9 @@ Für Lab 1 habe ich ChatGPT und Claude verwendet. Die KI-Tools haben mich vor al
 - **Was die KI gemacht hat:** Claude hat die README mit den Links zu meinen und den von mir reviewten Pull Requests geschrieben und die beiden Pitches aus unserer World-Café-Vorbereitung formuliert.
 - **Übernommen, geändert, verworfen:** Übernommen. Die Zahlen stammen aus unserem Team-Repository (Stand 14.12.2026).
 - **Wie geprüft:** Die Links und die Zahlen habe ich mit den Pull Requests und dem Datensatz verglichen.
+
+## 14.12.2026 · Lab 5, Task 7 (labs/05/SOURCE_CHECK.md, Punkt 4)
+- **Tool und Modell:** Claude (Anthropic) im Chat, eingestelltes Modell `claude-opus-5-5`.
+- **Was die KI gemacht hat:** Claude hat den Satz zur Lizenz unseres Datensatzes formuliert und eine Erklärung von CC BY-SA 4.0 für unseren Gruppenchat geschrieben.
+- **Übernommen, geändert, verworfen:** Übernommen. Die Lizenz CC BY-SA 4.0 hat unsere Gruppe am 14.12.2026 per Umfrage festgelegt.
+- **Wie geprüft:** Den Satz habe ich mit Punkt 4 (ShareAlike der Wikipedia-Texte) und dem Ergebnis der Umfrage verglichen.
