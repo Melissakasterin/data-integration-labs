@@ -165,3 +165,9 @@ Für Lab 1 habe ich ChatGPT und Claude verwendet. Die KI-Tools haben mich vor al
 - **Was die KI gemacht hat:** Claude hat den Code für Task 4 und 5 geschrieben (vorher mit Testdaten im Format der Citi-Bike-Dateien geprüft) und nach meinem Lauf die Antworten in den Markdown-Zellen mit meinen Ergebnissen formuliert.
 - **Übernommen, geändert, verworfen:** Übernommen.
 - **Wie geprüft:** Die Daten für Oktober und November habe ich selbst heruntergeladen und das Notebook auf meinem MacBook mit `jupyter nbconvert --execute` ausgeführt. Alle `assert`s bestehen (`Alle Vergleiche mit Task 4 bestanden.`). Die Zahlen in den Antworten habe ich mit den Ausgaben verglichen. Mit `git status` geprüft, dass kein `data`-Ordner committet wird.
+
+## 14.12.2026 · Lab 7, Teil A (labs/07/nhl)
+- **Tool und Modell:** Claude (Anthropic) im Chat, eingestelltes Modell `claude-opus-5-5`.
+- **Was die KI gemacht hat:** Claude hat `src/clean.py` (Bereinigung, Log, `check_nhl()`, `check_oscars()`, Join mit `franchises.csv`), `franchises.csv`, `explore.ipynb` mit den Antworten und `README.md` geschrieben und vorher mit meinen Dateien aus Lab 5 getestet. Die Zuordnungen der Franchises und die Gründe für kurze und fehlende Saisons hat Claude auf Wikipedia nachgeschlagen.
+- **Übernommen, geändert, verworfen:** Übernommen. Abrufzeiten und den Inhalt der Oscar-JSONs habe ich aus meinem Cache von Lab 5 geliefert.
+- **Wie geprüft:** `data/raw/` ist schreibgeschützt (`echo "fix" >> data/raw/nhl.csv` → `permission denied`). Nach `rm -rf data/processed` baut `python src/clean.py` alles neu, alle Prüfungen bestehen. `explore.ipynb` läuft mit `jupyter nbconvert --execute` ohne Fehler durch.
