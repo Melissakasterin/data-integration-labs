@@ -177,3 +177,9 @@ Für Lab 1 habe ich ChatGPT und Claude verwendet. Die KI-Tools haben mich vor al
 - **Was die KI gemacht hat:** Claude hat die Aufgabenstellung im Kurs-Repo gefunden, ein Skript mit allen Befehlen für die 7 Fragen geschrieben (vorher mit Testdaten im Format der Schuldatei geprüft) und nach meinem Lauf `schools.md` mit meinen Ausgaben und den Antworten formuliert.
 - **Übernommen, geändert, verworfen:** Übernommen. Bei Code `81` (Schulischer Lernort) ist die Einordnung als „keine Schule“ eine eigene Entscheidung, begründet in der Antwort.
 - **Wie geprüft:** Die Daten habe ich am 14.12.2026 selbst heruntergeladen und alle Befehle auf meinem MacBook ausgeführt. Die Zahlen in den Antworten habe ich mit den Ausgaben verglichen (z. B. 1.334 + 2.470 + 1 = 3.805). Mit `git status` geprüft, dass kein `data`-Ordner committet wird.
+
+## 14.12.2026 · Lab 7, Teil B, Task 7 (labs/07/schools.ipynb)
+- **Tool und Modell:** Claude (Anthropic) im Chat, eingestelltes Modell `claude-opus-5-5`.
+- **Was die KI gemacht hat:** Claude hat das Notebook geschrieben (Einlesen, Regeltabelle mit `str.fullmatch()`, Gruppierung der abgelehnten URLs, Regel mit `urlparse()`, Muster mit `re.VERBOSE`, Joins mit `validate=` und `indicator=True`, drei Varianten von `pd.to_datetime`), es vorher mit Testdaten im Format der Schuldatei geprüft und nach meinem Lauf die Antworten mit meinen Ergebnissen formuliert. Das URL-Muster stammt von der Folie „URLs“.
+- **Übernommen, geändert, verworfen:** Übernommen. Welche Zeilen keine Schulen sind, folgt meiner Entscheidung aus Task 6.
+- **Wie geprüft:** Das Notebook läuft auf meinem MacBook mit `jupyter nbconvert --execute` von oben bis unten durch, die `assert`s bestehen (24 Spalten, 5.651 Zeilen = `wc -l` − 2). Die Zahlen in den Antworten habe ich mit den Ausgaben verglichen, z. B. 5.651 − 200 − 27 = 5.424.
