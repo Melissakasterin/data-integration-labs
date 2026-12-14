@@ -153,3 +153,9 @@ Für Lab 1 habe ich ChatGPT und Claude verwendet. Die KI-Tools haben mich vor al
 - **Was die KI gemacht hat:** Claude hat das Gerüst des Notebooks mit den 8 Schnipseln angelegt (jeder in `try`/`except`), meine Erklärungen und Reparaturen in Task 1 geprüft und die Abschlussfrage um die Nummern der Schnipsel ergänzt. Task 2 (Code, Antworten und Belege aus meinen Shell-Ausgaben) hat Claude geschrieben.
 - **Übernommen, geändert, verworfen:** In Task 1 stammen die Vermutungen (vor dem Ausführen aufgeschrieben), die Erklärungen und die Reparaturen von mir. Task 2 habe ich übernommen.
 - **Wie geprüft:** Die Shell-Befehle (`grep -rn "export I="`, `./treasure` mit frühem Inventar) habe ich selbst ausgeführt. Das Notebook läuft mit frischem Kernel von oben bis unten durch, alle `assert`s bestehen. Ausgaben mit der Aufgabenstellung verglichen.
+
+## 14.12.2026 · Lab 6, Task 3 (dungeon.ipynb)
+- **Tool und Modell:** Claude (Anthropic) im Chat, eingestelltes Modell `claude-opus-5-5`.
+- **Was die KI gemacht hat:** Claude hat die Klassen `Inventory`, `Player`, `Encounter`, `Treasure`, `Potion` und `Monster`, die Spielläufe von Ada und Bob und die Antworten in den Markdown-Zellen geschrieben.
+- **Übernommen, geändert, verworfen:** Übernommen.
+- **Wie geprüft:** Die drei Spielskripte (`cellar/treasure`, `cellar/armoury/potion`, `cellar/armoury/chamber/statue`) habe ich selbst mit `grep -v '^$'` gelesen. Das Notebook läuft mit frischem Kernel durch, beide `assert`s aus der Aufgabe (Ada: 10 HP, `["amulet", "coins", "sword"]`) und die zusätzlichen bestehen.
