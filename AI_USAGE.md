@@ -147,3 +147,9 @@ Für Lab 1 habe ich ChatGPT und Claude verwendet. Die KI-Tools haben mich vor al
 - **Was die KI gemacht hat:** Claude hat den Bericht für `labs/07/README.md` aus meiner Bereinigung von GDELT (PR #17) und meinem Review von PR #16 formuliert.
 - **Übernommen, geändert, verworfen:** Übernommen. Die Bereinigung und das Review habe ich selbst durchgeführt (siehe AI_USAGE.md im Gruppen-Repo).
 - **Wie geprüft:** Die Angaben mit der Ausgabe von `python src/clean_gdelt.py` und den beiden PRs auf GitHub abgeglichen.
+
+## 14.12.2026 · Lab 6, Task 1 und 2 (dungeon.ipynb)
+- **Tool und Modell:** Claude (Anthropic) im Chat, eingestelltes Modell `claude-opus-5-5`.
+- **Was die KI gemacht hat:** Claude hat das Gerüst des Notebooks mit den 8 Schnipseln angelegt (jeder in `try`/`except`), meine Erklärungen und Reparaturen in Task 1 geprüft und die Abschlussfrage um die Nummern der Schnipsel ergänzt. Task 2 (Code, Antworten und Belege aus meinen Shell-Ausgaben) hat Claude geschrieben.
+- **Übernommen, geändert, verworfen:** In Task 1 stammen die Vermutungen (vor dem Ausführen aufgeschrieben), die Erklärungen und die Reparaturen von mir. Task 2 habe ich übernommen.
+- **Wie geprüft:** Die Shell-Befehle (`grep -rn "export I="`, `./treasure` mit frühem Inventar) habe ich selbst ausgeführt. Das Notebook läuft mit frischem Kernel von oben bis unten durch, alle `assert`s bestehen. Ausgaben mit der Aufgabenstellung verglichen.
