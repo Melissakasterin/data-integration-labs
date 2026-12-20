@@ -13,6 +13,9 @@ Melissa Kasterin ([Melissakasterin](https://github.com/Melissakasterin)) · [Cou
 | [Lab 03](labs/03/) | Version Control: commit graphs, branches, merge conflicts and pull requests in a team |
 | [Lab 04](labs/04/) | Agentic Coding: AI coding agent setup, pair project [co2-pipeline](https://github.com/Melissakasterin/co2-pipeline) and an AGENTS.md for our team repository |
 | [Lab 05](labs/05/) | Web Scraping: NHL statistics from an HTML table and Oscar films from a JSON API, built with AI support (see [AI_USAGE.md](AI_USAGE.md)) |
+| [Lab 06](labs/06/) | Python: classes for a small dungeon game and a Citi Bike analysis with the standard library and pandas |
+| [Lab 07](labs/07/) | Data Cleaning: NHL, Oscar and NRW school data cleaned with pandas and grep, sed, awk; cleaning rules as asserts; GDELT source cleaned for our group project (PR #17) |
+| [Lab 08](labs/08/) | Data Science Packages: bike data loaded, checked and visualised; research question on media coverage vs. Wikipedia pageviews for our group project (PR #18) |
 
 ### Lab 01 Files
 
@@ -20,7 +23,14 @@ Melissa Kasterin ([Melissakasterin](https://github.com/Melissakasterin)) · [Cou
 
 ## Gruppenprojekt: GDELT als Datenquelle
 
-Stand: 09.11.2026
+Stand: 14.12.2026 (die Abschnitte zur Kandidatensuche weiter unten zeigen den Stand vom 09.11.2026)
+
+### Aktueller Stand
+
+- **Datensatz:** Eine Zeile ist ein Monat eines Künstlers. 545 Zeilen (109 Monate × 5 Künstler, 01/2017–01/2026) und 24 Spalten mit Wikipedia-Aufrufen, GDELT-Medienberichten, Konzerten und Preisindizes von Destatis und Eurostat.
+- **Bereinigung GDELT (PR #17, Lab 7):** acht Prüfregeln als `assert` in `src/clean_gdelt.py`. Monate ohne Artikel und der GDELT-Ausfall im Juni 2025 sind mit `no_articles` und `gdelt_outage` markiert.
+- **Meine Forschungsfrage (PR #18, Lab 8):** Medienberichte und Wikipedia-Aufrufe hängen im selben Monat im Median mit ρ = 0,41 zusammen (Spearman, 5 Künstler, ohne Juni 2025). Mit einem Monat Versatz sind es nur 0,26 bzw. 0,19. Beide laufen also eher gleichzeitig.
+- Die Zahlen werden nach dem Merge der offenen PRs und der Entscheidung zum Zeitraum aktualisiert.
 
 ### Worum es geht
 
