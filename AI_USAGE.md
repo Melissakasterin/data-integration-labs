@@ -184,6 +184,12 @@ Für Lab 1 habe ich ChatGPT und Claude verwendet. Die KI-Tools haben mich vor al
 - **Übernommen, geändert, verworfen:** Übernommen. Welche Zeilen keine Schulen sind, folgt meiner Entscheidung aus Task 6.
 - **Wie geprüft:** Das Notebook läuft auf meinem MacBook mit `jupyter nbconvert --execute` von oben bis unten durch, die `assert`s bestehen (24 Spalten, 5.651 Zeilen = `wc -l` − 2). Die Zahlen in den Antworten habe ich mit den Ausgaben verglichen, z. B. 5.651 − 200 − 27 = 5.424.
 
+## 12.12.2026 · Lab 8, Task 1 bis 7 (labs/08/bikes.ipynb)
+- **Tool und Modell:** Claude (Anthropic) im Chat, eingestelltes Modell `claude-opus-5-5`.
+- **Was die KI gemacht hat:** Claude hat den Code für das Notebook vorgeschlagen, einen Teil der Antworten in den Markdown-Zellen formuliert und meine Rückfragen beantwortet.
+- **Übernommen, geändert, verworfen:** Den Code habe ich übernommen und angepasst. Die Antworten in den Markdown-Zellen stammen teils von mir, teils von Claude.
+- **Wie geprüft:** Ich habe Code, Ausgaben, Antworten und Diagramme selbst überprüft und bei Unklarheiten bei Claude nachgefragt. Den Fünf-Sekunden-Test (Task 7) habe ich am 14.12.2026 mit einer Freundin gemacht.
+
 ## 14.12.2026 · Lab 8, Task 8 (labs/08/README.md)
 - **Tool und Modell:** Claude (Anthropic) im Chat, eingestelltes Modell `claude-opus-5-5`.
 - **Was die KI gemacht hat:** Claude hat die README mit den Links zu meinen und den von mir reviewten Pull Requests geschrieben und die beiden Pitches aus unserer World-Café-Vorbereitung formuliert.
