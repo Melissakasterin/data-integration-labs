@@ -23,14 +23,13 @@ Melissa Kasterin ([Melissakasterin](https://github.com/Melissakasterin)) · [Cou
 
 ## Gruppenprojekt: GDELT als Datenquelle
 
-Stand: 14.12.2026 (die Abschnitte zur Kandidatensuche weiter unten zeigen den Stand vom 09.11.2026)
+Stand: 25.12.2026 (die Abschnitte zur Kandidatensuche weiter unten zeigen den Stand vom 09.11.2026)
 
 ### Aktueller Stand
 
-- **Datensatz:** Eine Zeile ist ein Monat eines Künstlers. 545 Zeilen (109 Monate × 5 Künstler, 01/2017–01/2026) und 24 Spalten mit Wikipedia-Aufrufen, GDELT-Medienberichten, Konzerten und Preisindizes von Destatis und Eurostat.
+- **Datensatz:** Eine Zeile ist ein Monat eines Künstlers. 540 Zeilen (108 Monate × 5 Künstler, 01/2017–12/2025) und 24 Spalten mit Wikipedia-Aufrufen, GDELT-Medienberichten, Konzerten und Preisindizes von Destatis und Eurostat. Veröffentlicht auf [Zenodo](https://zenodo.org/records/25328176) (Version 1.0, CC BY-SA 4.0).
 - **Bereinigung GDELT (PR #17, Lab 7):** acht Prüfregeln als `assert` in `src/clean_gdelt.py`. Monate ohne Artikel und der GDELT-Ausfall im Juni 2025 sind mit `no_articles` und `gdelt_outage` markiert.
-- **Meine Forschungsfrage (PR #18, Lab 8):** Medienberichte und Wikipedia-Aufrufe hängen im selben Monat im Median mit ρ = 0,41 zusammen (Spearman, 5 Künstler, ohne Juni 2025). Mit einem Monat Versatz sind es nur 0,26 bzw. 0,19. Beide laufen also eher gleichzeitig.
-- Die Zahlen werden nach dem Merge der offenen PRs und der Entscheidung zum Zeitraum aktualisiert.
+- **Meine Forschungsfrage (PR #18, Lab 8):** Medienberichte und Wikipedia-Aufrufe hängen im selben Monat im Median mit ρ = 0,40 zusammen (Spearman, 5 Künstler, je 107 Monate, ohne Juni 2025). Kommen die Medien einen Monat vorher, sind es 0,29, kommt Wikipedia einen Monat vorher, 0,17. Beide laufen also eher gleichzeitig.
 
 ### Worum es geht
 
@@ -75,9 +74,9 @@ Ziel: Künstler finden, die über den ganzen Zeitraum tatsächlich in GDELT vork
 - **Bands** fehlen, weil sie nicht im Feld `Persons` stehen (z. B. Oasis).
 - Die Treffer stammen aus weltweiten Nachrichten in allen Sprachen, nicht nur aus Deutschland.
 
-### Vorschlag zur Abstimmung (nicht beschlossen)
+### Künstlerauswahl
 
-Aus der Stichprobe habe ich fünf lebende, aktive Musiker mit hoher Abdeckung vorgeschlagen. **Die Gruppe hat darüber noch nicht entschieden.**
+Aus der Stichprobe habe ich fünf lebende, aktive Musiker mit hoher Abdeckung vorgeschlagen. Die Gruppe hat diese fünf übernommen.
 
 | Künstler | Treffer (Stichprobe) | Monate mit Treffer |
 |---|---|---|
@@ -91,13 +90,13 @@ Alternativen: Bob Dylan (1.170 / 104), Justin Bieber (963 / 92), Paul McCartney 
 
 ### Offene Punkte
 
-- [ ] **Künstlerauswahl:** finale Auswahl der fünf Künstler durch die Gruppe. Klären, ob eine Band wie Oasis dabei sein soll, denn dafür braucht es eine eigene Abfrage über `Organizations`.
-- [ ] **Fehlzuordnungen prüfen:** für jeden gewählten Künstler eine Stichprobe von Artikeln öffnen und prüfen, ob sie wirklich vom Künstler handeln.
-- [ ] **Geografische und sprachliche Einschränkung:** entscheiden, ob alle Nachrichten weltweit zählen oder nur deutsche Quellen bzw. deutschsprachige Artikel. Das soll zur deutschsprachigen Wikipedia in der Forschungsfrage passen. `dataset.md` (Stand Lab 1) plant noch mit englischen Artikeln und `en.wikipedia`.
-- [ ] **Lücke Juni 2025:** GDELT hatte von etwa 15.06. bis 01.07.2025 einen Ausfall. Dieser Monat muss markiert oder ausgeschlossen werden.
-- [ ] **Normierung:** Trefferzahlen durch die Gesamtzahl der GKG-Artikel im Monat teilen, weil die Nachrichtenmenge schwankt.
-- [ ] **Vollständige Datenerhebung:** nach der Abstimmung die Artikel pro Künstler und Monat für 01/2017 bis 12/2025 vollständig zählen, ohne Stichprobe. Vorher einen Dry Run machen, um die Datenmenge zu prüfen.
-- [ ] **Doppelte Artikel:** mögliche Duplikate markieren, z. B. denselben Artikel auf mehreren Websites, wie in `dataset.md` beschrieben.
+- [x] **Künstlerauswahl:** Taylor Swift, Ed Sheeran, Elton John, Bruce Springsteen und Lady Gaga. Oasis fällt weg, weil die Band im Zeitraum keine Konzerte in Deutschland hatte.
+- [x] **Einschränkung auf Deutschland:** Es zählen nur deutschsprachige Artikel deutscher Medien.
+- [x] **Vollständige Datenerhebung:** Artikel pro Künstler und Monat ohne Stichprobe gezählt (BigQuery, 282,47 GB).
+- [x] **Lücke Juni 2025:** Der Monat ist mit `gdelt_outage` markiert und in meiner Auswertung ausgeschlossen.
+- [ ] **Fehlzuordnungen prüfen:** für jeden Künstler eine Stichprobe von Artikeln öffnen und prüfen, ob sie wirklich vom Künstler handeln.
+- [ ] **Normierung:** Trefferzahlen sind nicht durch die Gesamtzahl der GKG-Artikel im Monat geteilt, obwohl die Nachrichtenmenge schwankt.
+- [ ] **Doppelte Artikel:** Jede URL zählt nur einmal, derselbe Artikel auf mehreren Websites aber mehrfach.
 
 ### Quelle
 
