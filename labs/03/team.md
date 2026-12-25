@@ -8,8 +8,8 @@ Gruppenrepository: [Esmaa21/Data-Integration-3.3](https://github.com/Esmaa21/Dat
 | --- | --- |
 | Mein Issue | [#1 Zeitraum in der README vereinheitlichen und F3 klären](https://github.com/Esmaa21/Data-Integration-3.3/issues/1) |
 | Mein Pull Request (Zeitraum) | [#2](https://github.com/Esmaa21/Data-Integration-3.3/pull/2) |
-| Mein Pull Request (F3) | [#NUMMER](https://github.com/Esmaa21/Data-Integration-3.3/pull/NUMMER) |
-| Pull Request, den ich reviewt habe | OFFEN |
+| Mein Pull Request (F3) | [#3](https://github.com/Esmaa21/Data-Integration-3.3/pull/3) |
+| Pull Request, den ich reviewt habe | [#8](https://github.com/Esmaa21/Data-Integration-3.3/pull/8) |
 
 ## Commit-Graph
 
